@@ -1,0 +1,47 @@
+{
+  "name": "p4elec-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tools for managing P4ELEC SD cards",
+  "type": "module",
+  "bin": {
+    "p4elec-tools": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "npm run build && tsc -p tsconfig.test.json && jasmine --config=jasmine.mjs",
+    "prepack": "npm run build",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "yargs": "^18.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.3",
+    "@types/jasmine": "^7.0.0",
+    "@types/node": "^26.0.0",
+    "@types/yargs": "^17.0.35",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "jasmine": "^7.0.0",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.0",
+    "typescript-eslint": "^8.74.0"
+  }
+}
